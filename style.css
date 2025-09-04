@@ -1,0 +1,63 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 24px;
+
+}
+
+.buttoems {
+    display: flex;
+    align-items: center;
+}
+
+.hominho {
+    display: flex;
+}
+
+.columbia {
+    display: flex;
+    align-items: center;
+}
+.oto {
+    display: flex;
+    margin-right: 45px;
+}
+
+.friboi {
+    margin-right: 45px;
+}
+
+.vermei {
+    background-color: #FB2C2C;
+    height: 36px;
+    width: 103px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 7px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.vermei span {
+    color: #ffffff;
+}
+
+.pato {
+    margin-right: 9px;
+}
+
+.pioi {
+    height: 36px;
+    width: 103px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.welcome {
+    background-color:violet;
+    height: 800px;
+    width: 100%;
+    
+}
