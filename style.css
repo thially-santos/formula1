@@ -2,7 +2,7 @@ header {
     display: flex;
     justify-content: space-between;
     margin: 24px;
-
+    background-color: #ffffff;
 }
 
 .buttoems {
@@ -56,7 +56,7 @@ header {
 }
 
 .welcome {
-    background-color:rgb(159, 0, 159);
+    background-color:#ffffff;
     height: 800px;
     width: 100%; 
     display: flex;
@@ -72,6 +72,7 @@ header {
 
 .peixe {
     display: flex;
+    align-items: center;
 }
 
 .botão {
@@ -104,7 +105,8 @@ h1 {
 }
 
 .calendario {
-    background-color: rgb(227, 74, 227);
+    background-color:#ffffff;
+    height: 200px;
     width: 270px;
     border-radius: 10px;
 }
@@ -142,3 +144,58 @@ h2 {
     font-size: 30px;
 }
 
+.hotnews {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.linha {
+    height: 0px;
+    flex-grow: 1;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.background-card1 {
+    background-image: url(img/Rectangle\ 9.png);
+    width: 409px;
+    height: 118px;
+    display: flex;
+    justify-content: end;
+    align-items: start;
+
+}
+
+.background-card2 {
+    background-image: url(img/Rectangle\ 9\ \(1\).png);
+    width: 409px;
+    height: 118px;
+    display: flex;
+    justify-content: end;
+    align-items: start;
+}
+
+.background-card3 {
+    background-image: url(img/Rectangle\ 9\ \(2\).png);
+    width: 409px;
+    height: 118px;
+    display: flex;
+    justify-content: end;
+    align-items: start;
+}
+
+.texto-card {
+   width: 270px; 
+   font-weight: bold;
+
+}
+
+.next-badge {
+    margin-top: 10px;
+    margin-right: 10px;
+}
